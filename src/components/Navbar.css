@@ -1,0 +1,66 @@
+.navbar{
+
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    height: 130px;
+    background-image: url('../../assets/white.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+
+ul,li{
+    display: inline-block;
+    padding: 15px;
+    padding-right: 30px;
+    cursor: pointer;
+    
+}
+img{
+ height: 80px;
+ margin-left: 30px;
+}
+ul{
+
+    padding-left: 200px;
+    
+}
+h1{
+  padding-left: 50px;
+  
+}
+input{
+
+    padding-right: 80px;
+    margin-left: 300px;  
+}
+
+.video{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+video{
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.absolute{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
